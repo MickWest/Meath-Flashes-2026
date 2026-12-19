@@ -62,6 +62,19 @@ The score is the root mean square angular separation across the seven flashes. L
 
 The fitted error of **1.04 arcminutes** is comparable to the local star calibration error. The next candidate missed by about 87 arcminutes. A stationary light or a fixed camera defect would also have to explain the motion within a single zoom setting. A moving aircraft could in principle trace the same angles. No aircraft track was used to rule out every such possibility. The independent orbital prediction is what singles out COSMOS 2510.
 
+### Where did the orbital elements come from?
+
+The Sitrec recreation uses [Space-Track](https://www.space-track.org/) general perturbations (GP) record **367885162** for **COSMOS 2510** (NORAD 41032, international designator 2015-066A). Sitrec read the Orbit Mean-Elements Message (OMM) fields from a CSV file and used SGP4 to calculate the satellite’s position. The CSV carries the orbital elements that a two-line element set (TLE) would encode.
+
+| Space-Track field | UTC | Meaning |
+|---|---|---|
+| `EPOCH` | 2026-12-16 08:00:00.107712 | Reference time for the orbital elements |
+| `CREATION_DATE` | 2026-12-17 03:20:46 | When Space-Track published this record |
+
+I selected the record with the epoch closest to 23:32 UTC on 16 December. Its epoch preceded the sighting, but Space-Track published it the following morning. This makes the comparison a **retrospective reconstruction**.
+
+Sitrec’s `proxyStarlink.php` requested all objects for 16–17 December 2026. The [Space-Track `gp_history` query](https://www.space-track.org/basicspacedata/query/class/gp_history/EPOCH/2026-12-16--2026-12-18/orderby/NORAD_CAT_ID,EPOCH/format/csv/predicates/OBJECT_NAME,OBJECT_ID,NORAD_CAT_ID,EPOCH,CREATION_DATE,MEAN_MOTION,ECCENTRICITY,INCLINATION,RA_OF_ASC_NODE,ARG_OF_PERICENTER,MEAN_ANOMALY,BSTAR,MEAN_MOTION_DOT,MEAN_MOTION_DDOT,OBJECT_TYPE,RCS_SIZE,LAUNCH_DATE,DECAY_DATE,COUNTRY_CODE,SITE,GP_ID,FILE,MEAN_ELEMENT_THEORY,EPHEMERIS_TYPE) selects records by epoch and returns CSV (Space-Track sign-in required). To find the exact row, filter the result by `GP_ID = 367885162`. The wider search also used a 19 December catalogue snapshot, as described in [Sources and methods](sources.md#from-orbital-elements-to-the-comparison).
+
 ### How much does the clock matter?
 
 At the assumed site the fitted first flash falls at **23:32:22.724 UTC**. The decimals let someone repeat the calculation. The camera time is much less certain. Moving the assumed site across a grid around Navan moved the fitted second from 3.5 to 42.0 seconds past 23:32.
