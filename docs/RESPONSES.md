@@ -84,6 +84,29 @@ In this example, observers in **Dublin, Belfast and Galway** could all be in the
 
 We used Navan as a reference point in County Meath. The camera could have been anywhere within the reflection, so the whole oval could shift. As the reflector turns, the patch can sweep over a much larger area. A less uniform surface can spread the light farther, at the cost of peak brightness. Clouds, camera sensitivity and viewing direction also affect who could detect the flash.
 
+### How can such a wide reflection produce such a short flash?
+
+Watch the blue dot at Navan. The leading edge of the gold oval starts the flash there. The trailing edge ends it. Someone farther along the path would see the flash a little later.
+
+![The reflected sunlight sweeps northwest across Ireland at two rotation speeds. The blue dot lights up while it is inside the reflection.](../reflection-sweep.gif)
+
+[Watch or download the MP4](https://raw.githubusercontent.com/MickWest/Meath-Flashes-2026/main/reflection-sweep.mp4). Both sweeps play **100 times slower than real time**. The inset magnifies the changes in mirror and beam angle and the beam width by 30 so you can see the motion. The graph shows an ideal uniform solar disk. It illustrates when light reaches Navan, without predicting the camera’s pixel values.
+
+**Why does it cross so fast?** In this example the mirror turns in the plane containing the Sun, satellite and observer. Tilt the mirror by one degree and the reflected beam turns through two degrees. At a range of 36,373 km, even a small change in angle moves the reflection hundreds of kilometres. The light pattern sweeps across the ground much faster than the satellite travels.
+
+For a central crossing, divide the Sun’s **0.5414°** angular diameter by the beam’s angular speed. This is the same geometry used by [Nir et al., equation 2](https://arxiv.org/pdf/2011.03497#page=3). We know the approximate interval between flashes. Here are two rotations that could give that interval.
+
+| Example | Time per turn | Time between flashes | Beam speed | Time in the light at Navan |
+|---|---:|---:|---:|---:|
+| One reflective face | 24.65 s | 24.65 s | 29.21°/s | **18.5 ms** |
+| Two opposite reflective faces | 49.30 s | 24.65 s | 14.60°/s | **37.1 ms** |
+
+With two opposite faces, one can take the place of the other after half a turn. The satellite can spin half as fast and still give the same interval. Each flash then lasts twice as long. At 100× slow motion these two flashes last about 1.85 and 3.71 seconds on screen.
+
+**What did the camera actually record?** The first flash appears in four frames (78–81) and in six frames in the replay (257–262). Another flash appears in just one frame (1023). The edit repeats frames and changes playback speed, and we lack the original exposures. Multiplying a frame count by 1/30 second would give the time on screen in that edit. We cannot recover the true flash duration that way.
+
+The northwest sweep, spin axis and alignment through Navan are illustrative. The animation uses the first flash’s fitted geometry, traces sunlight to a curved Earth and accounts for light taking slightly different times to reach different places. The [static map](#how-big-is-the-right-place) shows a single mirror orientation. A moving reflection can differ slightly in shape at a common arrival time. An off-centre crossing can be shorter, and a less uniform reflector can spread the light over a longer interval. Neither example establishes how COSMOS 2510 was rotating.
+
 ### How long was the right time?
 
 The [seven separate peaks](../README.md#using-the-stars-as-a-clock) span **197 seconds**. The cumulative ending shows **13 bursts** from source frame 2843 to 4618. At 30 frames per second and the estimated fivefold speed-up, that covers **(4618 − 2843) × 5 / 30 ≈ 296 seconds**, almost five minutes. The bursts overlap the earlier footage. They give an estimate of the duration of the sequence without adding independent positions.

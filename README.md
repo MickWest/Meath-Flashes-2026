@@ -101,6 +101,14 @@ A reflective surface sweeping sunlight past the camera could produce a short, in
 
 *One possible alignment at the first flash. The blue dot marks Navan, the reference location for the calculation. The actual centre of the reflection is unknown.*
 
+### How long does one flash last?
+
+![At 100 times slow motion, a moving patch of sunlight crosses Ireland twice in two different rotation models. A graph shows the time Navan spends in the light.](reflection-sweep.gif)
+
+The video gives us the **24.65 seconds between flashes**. A single flash lasts only as long as the reflection takes to pass the camera. The two examples give **18.5 and 37.1 milliseconds** for a central crossing. Both reproduce the same spacing. The edited recording leaves the actual duration and rotation rate uncertain.
+
+[Watch the 20-second MP4](https://raw.githubusercontent.com/MickWest/Meath-Flashes-2026/main/reflection-sweep.mp4) · [How the sweep and timing were calculated](docs/RESPONSES.md#how-can-such-a-wide-reflection-produce-such-a-short-flash)
+
 ## What to check in the next clip
 
 Preserve the original recording. Look for repeats and speed changes before measuring a period. Use the stars to calibrate both position and time when the camera is steady. Test a candidate against the entire path, including the gaps, and check whether sunlight reaches it. Here a camera original, a checked clock and a better estimate of the observing area would allow a stricter prediction without fitting the time.
