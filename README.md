@@ -97,6 +97,10 @@ A reflective surface sweeping sunlight past the camera could produce a short, in
 
 **How lucky did the camera have to be?** In a follow-up, Nero raised the question of being in the right place at the right time. At this distance a flat reflector could light a patch of ground roughly **344 × 386 km** across. The flashes recurred about **every 25 seconds for nearly five minutes**. [See the footprint estimate, the timing evidence and the limits of the survey rates](docs/RESPONSES.md#2-how-lucky-did-the-camera-have-to-be).
 
+[![A modelled reflection 344 by 386 km across, centred on Navan in County Meath, with Dublin, Belfast and Galway inside the oval](reflection-ireland.png)](docs/RESPONSES.md#how-big-is-the-right-place)
+
+*One possible alignment at the first flash. The blue dot marks Navan, the reference location for the calculation. The actual centre of the reflection is unknown.*
+
 ## What to check in the next clip
 
 Preserve the original recording. Look for repeats and speed changes before measuring a period. Use the stars to calibrate both position and time when the camera is steady. Test a candidate against the entire path, including the gaps, and check whether sunlight reaches it. Here a camera original, a checked clock and a better estimate of the observing area would allow a stricter prediction without fitting the time.

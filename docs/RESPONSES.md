@@ -76,7 +76,13 @@ At the [first flash](../measurements.csv), COSMOS 2510 was about **36,373 km fro
 
 I used the [nominal solar radius](https://www.astronomy.ohio-state.edu/pogge.1/Ast2292/Docs/NominalConstants.pdf) of 695,700 km and a Sun–satellite distance of about 147.25 million km. The angular diameter is `2 × arcsin(695,700 / 147,251,379)`. Tracing 4,096 rays around the rim of the cone to the WGS84 ellipsoid gives the same dimensions to the nearest kilometre.
 
-That is the estimated size of the illuminated patch **at one instant**, assuming a flat reflector aimed toward the observing area. We don't know where the camera was within it. As the reflector turns, the patch can sweep over a much larger area. A less uniform surface can spread the light farther, at the cost of peak brightness. Clouds, the camera’s sensitivity and the direction it faces also matter. The calculation cannot tell us who else saw it.
+![Map of Ireland with a gold oval 386 km from northwest to southeast and 344 km across it, centred on Navan for illustration](../reflection-ireland.png)
+
+*One possible alignment at the first flash. The gold oval shows where reflected sunlight would reach the ground at one instant if the centre of the reflection fell on Navan. Coastline from [Natural Earth](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/).*
+
+In this example, observers in **Dublin, Belfast and Galway** could all be in the same reflection at once. Cork would lie outside it. The oval stretches northwest to southeast because the light arrives at an angle from the northwest.
+
+We used Navan as a reference point in County Meath. The camera could have been anywhere within the reflection, so the whole oval could shift. As the reflector turns, the patch can sweep over a much larger area. A less uniform surface can spread the light farther, at the cost of peak brightness. Clouds, camera sensitivity and viewing direction also affect who could detect the flash.
 
 ### How long was the right time?
 
