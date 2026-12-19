@@ -91,6 +91,10 @@ At the first flash the Sun was 58.3° below the observer’s horizon. A low sate
 
 A reflective surface sweeping sunlight past the camera could produce a short, intense glint. Several surfaces can flash in one rotation, and the camera can miss flashes. The recurrence by itself cannot establish a spin period. The reflecting surface and the satellite’s orientation remain unknown.
 
+## Responses to public criticism
+
+**Could a satellite that far away flash so brightly?** [Nero (@kevinconrad222), 19 December 2026](https://x.com/kevinconrad222/status/2134401843484664150), compared the flashes with the much dimmer satellites often seen in low orbit. A flat surface can briefly direct a reflection of the Sun toward one observer. Astronomers have recorded glints around magnitude +2 at comparable distances. The edited night-vision video gives no reliable peak magnitude for these flashes. [Read the objection, the brightness calculation and the checks on the video](docs/RESPONSES.md#1-could-a-satellite-that-far-away-flash-so-brightly).
+
 ## What to check in the next clip
 
 Preserve the original recording. Look for repeats and speed changes before measuring a period. Use the stars to calibrate both position and time when the camera is steady. Test a candidate against the entire path, including the gaps, and check whether sunlight reaches it. Here a camera original, a checked clock and a better estimate of the observing area would allow a stricter prediction without fitting the time.
