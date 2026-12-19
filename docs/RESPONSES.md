@@ -103,7 +103,7 @@ For a central crossing, divide the Sun’s **0.5414°** angular diameter by the 
 
 With two opposite faces, one can take the place of the other after half a turn. The satellite can spin half as fast and still give the same interval. Each flash then lasts twice as long. At 100× slow motion these two flashes last about 1.85 and 3.71 seconds on screen.
 
-**What did the camera actually record?** The first flash appears in four frames (78–81) and in six frames in the replay (257–262). Another flash appears in just one frame (1023). The edit repeats frames and changes playback speed, and we lack the original exposures. Multiplying a frame count by 1/30 second would give the time on screen in that edit. We cannot recover the true flash duration that way.
+The [individual frames](#what-do-the-individual-frames-tell-us) give conditional bounds on the bright part of a flash. The same flash appears in four frames in the wide shot and six in a half-speed replay.
 
 The northwest sweep, spin axis and alignment through Navan are illustrative. The animation uses the first flash’s fitted geometry, traces sunlight to a curved Earth and accounts for light taking slightly different times to reach different places. The [static map](#how-big-is-the-right-place) shows a single mirror orientation. A moving reflection can differ slightly in shape at a common arrival time. An off-centre crossing can be shorter, and a less uniform reflector can spread the light over a longer interval. Neither example establishes how COSMOS 2510 was rotating.
 
@@ -122,3 +122,47 @@ There is a close parallel in [Nir et al., section 3.2 and figures 2–3](https:/
 For scale, a field about **40° × 25°**, like the wide part of the Meath video, covers roughly **1,000 square degrees**. Applying the survey average uniformly gives about **340 × 1,000 / 41,253 ≈ 8 flashes per hour** in a field that size. That example counts individual flashes, including repeats. Actual rates vary with sky direction, Earth's shadow, time and camera sensitivity. A digitally enlarged crop covers less sky. We cannot assign that rate to this particular view of Cassiopeia or to flashes as bright as the ones in the clip.
 
 **How improbable was this exact recording?** Predicting a flash from a named satellite at a chosen second is a different question from finding a flashing object in footage and then identifying it. We lack the satellite’s orientation history and the total recording time, including nights with no flashes. We cannot put a reliable probability on that catch. We can test the identification against the [measured path of all seven flashes](../README.md#identifying-the-satellite).
+
+### What do the individual frames tell us?
+
+**The bright part of each of the first three flashes fits between low samples about 0.13 to 0.17 seconds apart in the normal-speed edit.** The actual flash can be much shorter. A pulse lasting only a few milliseconds could appear in two consecutive exposures if one ends as the next begins.
+
+![Four bright display frames collapse to two image updates. The lower diagram compares an 18.5 ms pulse across two shutter settings.](../exposure.png)
+
+#### Which frames are new?
+
+Look at the changing noise in the sky away from the flash. A new image usually changes that noise. A repeated image can still change slightly during compression. In the long normal-speed cut, about 40% of the transitions show very little change. The usual sequence is **A, B, C, C, C**. A frame held on screen for three slots contributes only one image. Even a new image might be a blend.
+
+| Flash | Strong frames in the edit | Likely distinct bright images | Low samples on either side | Separation on the 30 fps clock |
+|---|---|---|---|---:|
+| First | 78–81 | 78 and 79 | 77 and 82 | 167 ms |
+| Second | 1023 | 1023 | 1020 and 1024 | 133 ms |
+| Third | 1761–1764 | 1761 and 1762 | 1760 and 1765 | 167 ms |
+
+For the second flash, frames 1021 and 1022 look like copies of 1020. Using 1022 as a fresh exposure would make the gap look like just 67 ms. The later accelerated cut skips too much time for this test. The star-trail composite retains earlier light.
+
+**The replay helps check the edit.** After matching the background in all 102 wide frames to the enlarged replay, the best matches advance 1.999 replay frames per wide frame. That gives half-speed playback. Replay frame 259 looks like about 54% of frame 258 plus 46% of frame 261. The background and the flash give the same mix independently. Six bright replay frames therefore do not establish six camera exposures.
+
+#### How does the shutter affect the bounds?
+
+Assume one continuous bright pulse, a fixed shutter setting for the same sensor row, and no mixing between exposures. Call the time between exposure starts **T** and the time the shutter is open **E**.
+
+- **Lower limit.** Light captured in two consecutive exposures has to span the closed gap, **T − E**. If the shutter stays open for almost the whole interval, this limit approaches zero.
+- **Upper limit.** If two exposures with no contribution from the bright pulse start **Δ** apart, the pulse between them can last at most **Δ − E**. The first exposure must finish before the pulse starts. The next low exposure must start after it ends.
+
+The [Aurora specifications](https://support.sionyx.com/support/solutions/articles/61000259202-video-mode-definitions-and-format) list several camera rates. We know the exported file plays at 30 fps. We do not know the original rate, shutter time or which exposures the editor discarded. Here are two possible ways to get the observed five-frame pattern. Assume A, B and C are consecutive exposures and that the editor drops one further exposure at 24 fps or two at 30 fps before the next A.
+
+| Assumed camera rate | Exposure | Minimum span for two adjacent hits | Maximum for first and third bright cores | Maximum for second bright core |
+|---|---:|---:|---:|---:|
+| 24 fps | 41.7 ms | 0 ms | 125 ms | 83.3 ms |
+| 24 fps | 20.8 ms | 20.8 ms | 145.8 ms | 104.2 ms |
+| 30 fps | 33.3 ms | 0 ms | 133.3 ms | 100 ms |
+| 30 fps | 10 ms | 23.3 ms | 156.7 ms | 123.3 ms |
+
+In these examples the first and third pulses fall between successive A images. The second falls between the previous C and the following B, one camera interval less. The table assumes that the weak samples contain none of the bright core. No row identifies the camera settings.
+
+**What if the faint samples are real?** Frames 77 and 1024 each show about ten grey levels of excess near the flash. These stand out against the surrounding footage. Frame 1760 is less persuasive because comparable fluctuations occur elsewhere. If 77, 78 and 79 really caught one pulse in three consecutive exposures, it would have to span **2T − E**, at least 33.3 ms at 30 fps or 41.7 ms at 24 fps with continuous exposures. That would exclude an 18.5 ms pulse for that event. Processing can also put a faint trace into an adjacent frame, so we cannot establish that stronger lower limit. Fainter light could extend beyond the bright-core limits.
+
+**Does this distinguish the two rotation models?** Both the 18.5 ms and 37.1 ms examples can reach two adjacent exposures at 30 fps with the shutter open continuously. At that rate an 18.5 ms pulse needs exposures longer than about **14.8 ms** to reach two frames. With a 10 ms exposure only the longer pulse could cross the gap. The edited images alone cannot choose between them. An original camera clip with exposure timing and information about temporal filtering would help.
+
+[Frame measurements](../frame-samples.csv) · [Measurement method](../sources.md#checking-repeated-frames-and-blends)

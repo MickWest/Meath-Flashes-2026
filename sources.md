@@ -13,13 +13,24 @@ The date, time, county and camera model come from the filename associated with t
 | Original frames, inclusive | Treatment |
 |---|---|
 | 0–101 | Keep the first wide shot |
-| 102–305 | Remove the enlarged replay |
+| 102–305 | Remove the enlarged half-speed replay |
 | 306–1789 | Keep one frame per source frame |
 | 1790–2743 | Hold each frame for five slots at 30 fps |
 | 2744–2754 | Omit the camera jolt |
 | 2755–4700 | Use the cumulative image only to check timing |
 
-I measured flash brightness above the background in a small area around the light, subtracting the local background and using the brighter core for the centroid. Some peaks reached the maximum pixel value. The clip cannot reliably constrain the peak intensity or duration. The independent timing check in the cumulative segment groups nearby positive changes and fits their playback frame against burst number.
+I measured flash brightness above the background in a small area around the light, subtracting the local background and using the brighter core for the centroid. Some peaks reached the maximum pixel value. The clip leaves the peak intensity and precise flash duration uncertain. The independent timing check in the cumulative segment groups nearby positive changes and fits their playback frame against burst number.
+
+### Checking repeated frames and blends
+
+The [frame table](frame-samples.csv) uses zero-based frames in the source MP4. The reference column identifies the crop centre calculation, including 1762 for the third flash. The highest summed signal in that group occurs in a later copy, 1764.
+
+- Decode the video to 8-bit greyscale with OpenCV. Take the leftmost 920 pixels and reduce by half with area averaging. For each frame, measure the mean absolute change from the preceding frame in four 200 × 160 pixel patches with upper left corners at (15,40), (245,40), (15,326) and (245,326). The table gives the median, minimum and maximum of those four changes.
+- In frames 316–1789, 588 of 1,474 transitions fall below one grey level. Moving the threshold from 0.7 to 1.25 changes that count from 583 to 590. In the chart, a stricter threshold of 0.5 marks the clearest holds in the three short windows shown. The first wide cut has a lower noise level than the others.
+- For the light measurement take 81 × 81 pixel patches centred on (1505,684), (956,564) and (1254,558) in the first three cuts. Subtract each cut’s temporal median image. Find the centroid in the reference frame with weights equal to excess above 40, clipped below at zero. Use scale radii of 5, 16 and 8 pixels respectively. Subtract the mean in an annulus from 1.3 to 2 radii from the mean inside 0.6 radii. The chart marks a difference over 100 as bright and over 7 through 100 as weak. These are illustrative display thresholds. The two final columns give the highest raw grey level and the sum of raw excess above 55 within two radii. The clipped cores cannot give calibrated flux.
+- For the replay, use wide pixels 1250–1739 horizontally and 540–814 vertically. Align (1505.47,684.81) to (954.38,563.67) at 3.162× magnification. Exclude pixels within 35 wide pixels of the flash and pixels averaging 32 or more. Subtract each cut’s time average at each pixel. Match frames by maximum Pearson correlation and fit the replay frame against wide frame. The median best correlation is 0.68. Fitting frame 259 as a weighted average of 258 and 261 gives 53.6% of 258 in the sky and 53.7% in the central 56 × 56 flash crop.
+
+The [duration calculation](docs/RESPONSES.md#what-do-the-individual-frames-tell-us) uses the actual gaps in each proposed camera sequence. Repeated output frames alone give no measurement of the shutter time.
 
 ## From pixels to directions
 

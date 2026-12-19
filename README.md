@@ -16,7 +16,7 @@ The blue circles are the measured positions. The red crosses are where the satel
 
 The available video is an edited copy. Its filename describes a Sionyx Aurora recording made at 23:32 in County Meath, Ireland. It gives 16 December and says “last night.” The post identifier dates to the following morning, 17 December 2026. That is how the year was inferred. The original camera file and a clock check were unavailable.
 
-The first flash peaks at frame **78**. Six seconds later a larger flash appears at frame **258**. Align the surrounding stars and undo the 3.16× enlargement. The light lands at the same offset from Ruchbah, within a small fraction of a pixel in the wide view. This is a replay. Counting it again would give a misleading interval.
+The first flash peaks at frame **78**. Six seconds later a larger flash appears at frame **258**. Align the surrounding stars and undo the 3.16× enlargement. The light lands at the same offset from Ruchbah, within a small fraction of a pixel in the wide view. The changing sky noise shows that this is a half-speed replay. Counting it again would give a misleading interval.
 
 The closing section holds on to bright pixels. Stars grow trails, and the flash site brightens in steps. This is useful for counting bursts. Once a pixel has turned white, a later flash can add light only around its edges in this composite. The centre of those newly bright pixels can fall to one side of the true centre. I used the individual flashes in the forward footage to measure positions.
 
@@ -108,6 +108,14 @@ A reflective surface sweeping sunlight past the camera could produce a short, in
 The video gives us the **24.65 seconds between flashes**. A single flash lasts only as long as the reflection takes to pass the camera. The two examples give **18.5 and 37.1 milliseconds** for a central crossing. Both reproduce the same spacing. The edited recording leaves the actual duration and rotation rate uncertain.
 
 [Watch the 20-second MP4](https://raw.githubusercontent.com/MickWest/Meath-Flashes-2026/main/reflection-sweep.mp4) · [How the sweep and timing were calculated](docs/RESPONSES.md#how-can-such-a-wide-reflection-produce-such-a-short-flash)
+
+### How many exposures caught the light?
+
+The first and third flashes each occupy four bright frames, but each shows **two likely image updates**. The second flash shows one strong image. The bright parts fit inside gaps of about 133–167 ms between low samples in the normal-speed edit. A much shorter flash can reach two exposures if it crosses the boundary between them.
+
+[![Which frames repeat, and how an 18.5 millisecond pulse can reach two exposures](exposure.png)](docs/RESPONSES.md#what-do-the-individual-frames-tell-us)
+
+[See the exposure assumptions, conditional bounds and faint adjacent signals](docs/RESPONSES.md#what-do-the-individual-frames-tell-us) · [Frame measurements](frame-samples.csv)
 
 ## What to check in the next clip
 
