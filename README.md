@@ -95,6 +95,8 @@ A reflective surface sweeping sunlight past the camera could produce a short, in
 
 **Could a satellite that far away flash so brightly?** [Nero (@kevinconrad222), 19 December 2026](https://x.com/kevinconrad222/status/2134401843484664150), compared the flashes with the much dimmer satellites often seen in low orbit. A flat surface can briefly direct a reflection of the Sun toward one observer. Astronomers have recorded glints around magnitude +2 at comparable distances. The edited night-vision video gives no reliable peak magnitude for these flashes. [Read the objection, the brightness calculation and the checks on the video](docs/RESPONSES.md#1-could-a-satellite-that-far-away-flash-so-brightly).
 
+**How lucky did the camera have to be?** In a follow-up, Nero raised the question of being in the right place at the right time. At this distance a flat reflector could light a patch of ground roughly **344 × 386 km** across. The flashes recurred about **every 25 seconds for nearly five minutes**. [See the footprint estimate, the timing evidence and the limits of the survey rates](docs/RESPONSES.md#2-how-lucky-did-the-camera-have-to-be).
+
 ## What to check in the next clip
 
 Preserve the original recording. Look for repeats and speed changes before measuring a period. Use the stars to calibrate both position and time when the camera is steady. Test a candidate against the entire path, including the gaps, and check whether sunlight reaches it. Here a camera original, a checked clock and a better estimate of the observing area would allow a stricter prediction without fitting the time.
